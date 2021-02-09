@@ -29,4 +29,4 @@ Users must be able to:
 ## Wireframe
 I created a roughly sketch of a wireframe to indicate how the interface should look.  
   
-![Wireframe of edit profile screen](https://github.com/pmvdbijl7/matching-app/blob/main/wiki/edit_profile.jpg)
+![Wireframe of edit profile screen](./images/edit_profile.jpg)
