@@ -1,9 +1,9 @@
 ## Concept
-+ [Ideas & Concept](./Ideas-&-Concept.md)
-+ Job Stories
-+ Requirements
-+ Interface
-+ Design & Styling
++ [Ideas & Concept](https://github.com/pmvdbijl7/matching-app/wiki/Ideas-&-Concept)
++ [Job Stories](https://github.com/pmvdbijl7/matching-app/wiki/Job-Stories)
++ [Requirements](https://github.com/pmvdbijl7/matching-app/wiki/Requirements)
++ [Interface](https://github.com/pmvdbijl7/matching-app/wiki/Interface)
++ [Design & Styling](https://github.com/pmvdbijl7/matching-app/wiki/Design-&-Styling)
 
 ## Configuration
 + Version Control
