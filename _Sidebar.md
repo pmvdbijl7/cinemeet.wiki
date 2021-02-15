@@ -1,5 +1,5 @@
 ## Concept
-+ Ideas & Concept
++ [Ideas & Concept](./Ideas-&-Concept.md)
 + Job Stories
 + Requirements
 + Interface
