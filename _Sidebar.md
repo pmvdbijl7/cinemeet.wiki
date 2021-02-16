@@ -1,25 +1,15 @@
-## Concept
-+ [Ideas & Concept](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#concept-and-target-audience)
+## Project Tech
++ [Concept & Target Audience](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#concept-and-target-audience)
 + [Job Stories](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#job-stories)
-+ [Requirements](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#requirements-list)
-+ [Interface](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#wireframe)
-+ [Design & Styling](https://github.com/pmvdbijl7/matching-app/wiki/Design-&-Styling)
++ [Requirements List](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#requirements-list)
++ [Wireframe](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#wireframe)
++ [Git Strategy](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#git-strategy)
 
-## Configuration
-+ Version Control
-+ Text Editor
-+ Command Line
-+ Coding Standards
-+ Linters
-+ Deployment
+## Backend Development
++
 
-## Server-side
-+ Templating Engine
-+ Database Structure
-
-## Client-side
-+ JavaScript Concepts
-+ Component
+## Frontend Development
++
 
 ## Meta
 + Feedback
