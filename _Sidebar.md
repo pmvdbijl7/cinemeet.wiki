@@ -1,8 +1,8 @@
 ## Concept
-+ [Ideas & Concept](https://github.com/pmvdbijl7/matching-app/wiki/Ideas-&-Concept)
-+ [Job Stories](https://github.com/pmvdbijl7/matching-app/wiki/Job-Stories)
-+ [Requirements](https://github.com/pmvdbijl7/matching-app/wiki/Requirements)
-+ [Interface](https://github.com/pmvdbijl7/matching-app/wiki/Interface)
++ [Ideas & Concept](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#concept-and-target-audience)
++ [Job Stories](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#job-stories)
++ [Requirements](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#requirements-list)
++ [Interface](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#wireframe)
 + [Design & Styling](https://github.com/pmvdbijl7/matching-app/wiki/Design-&-Styling)
 
 ## Configuration
