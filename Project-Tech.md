@@ -3,7 +3,7 @@ On this page you can see all information, homework and assignments of the Projec
 ***
 
 # Week 2
-In this second week I read some articles on how to make a good `readme.md` for my project. For this I put the main topics applicable to my project in the `readme.md` along with some badges to give information about the version numbers of packages I use for my project, or to give information about the commit activity of the repository.
+In this second week I read some articles on how to make a good [`readme.md`](https://github.com/pmvdbijl7/matching-app/blob/main/README.md) for my project. For this I put the main topics applicable to my project in the [`readme.md`](https://github.com/pmvdbijl7/matching-app/blob/main/README.md) along with some badges to give information about the version numbers of packages I use for my project, or to give information about the commit activity of the repository.
 Then I started creating a Git strategy to indicate how I write my commit messages and whether I use branches and issues.
 I also started coding the pages that I ultimately need for my features.
 
@@ -24,7 +24,9 @@ First of all, it is not always necessary to add a body to a commit. Sometimes a 
 ```text
 Fixed bug issue post request
 
-The command line indicated that there was a problem posting data from the profile form to the database. There was an error in the post request from the profile page. This was fixed by rewriting it.
+The command line indicated that there was a problem posting data from
+the profile form to the database. There was an error in the post request
+from the profile page. This was fixed by rewriting it.
 ```
 
 ### Limit the subject line to 50 characters
