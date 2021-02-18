@@ -86,6 +86,7 @@ Users must be able to:
 5. Save their changes easily and quickly
 
 ## Wireframe
-I created a roughly sketch of a wireframe to indicate how the interface should look.  
+I created roughly sketches of some wireframes to indicate how the interface should look.  
   
-![Wireframe of edit profile screen](./images/edit_profile.jpg)
+<img src=./images/edit_profile.jpg alt="Wireframe of edit profile screen" width="300" />
+<img src=./images/edit_profile_preview.jpg alt="Wireframe of edit profile screen" width="300" />
