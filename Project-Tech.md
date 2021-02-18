@@ -8,7 +8,7 @@ Then I started creating a Git strategy to indicate how I write my commit message
 I also started coding the pages that I ultimately need for my features.
 
 ## Git Strategy
-With the Git strategy in this repository, I'm going to use a seperate "develop" branch to push commits to it every time. At the beginning of each week on Monday, I will merge the develop branch with the main branch when I am satisfied with the changes/additions made.
+With the Git strategy in this repository, I'm going to create seperate branches each time I want to commit a bug or a feature. In addition, I will also create a "develop" branch to which I will pull all commits from the separate branches. At the beginning of each week on Monday, I will merge the develop branch with the main branch when I am satisfied with the changes/additions made.
 
 To make it clear how I want commit messages to be written in this repository, I have set a few rules:
 1. [Separate subject form body with a blank line](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#separate-subject-from-body-with-a-blank-line)
