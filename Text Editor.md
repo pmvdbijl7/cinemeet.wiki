@@ -3,5 +3,9 @@ I chose to use **Visual Studio Code** as a text editor. This is because I always
 ## Theme
 There are many different themes you can use on VS Code. VS Code itself already has a number of standard themes that you can use. But you can also install new themes via the extensions. I chose to use **"Material Theme Darker High Contrast"** as the theme. I chose this one because I like to work with a dark background as I am most often coding in the evening.
 
-<img src=./images/vscode_theme.jpg alt="Wireframe of edit profile screen" />
+<img src=./images/vscode_theme.jpg alt="Visual Studio Code Theme" />
 
+## Settings
+In addition to choosing a theme, I also adjusted a number of settings of my text editor. For example, I have adjusted the "tab-size". This way you can adjust the editor even more to your own preferences.
+
+<img src=./images/vscode_settings.jpg alt="Visual Studio Code Settings" />
