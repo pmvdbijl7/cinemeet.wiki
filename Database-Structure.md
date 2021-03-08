@@ -2,10 +2,10 @@ To show what the database structure looks like, below is a table of the users co
 
 | **NAME** | **TYPE** | **VALUE** |
 |----------|----------|-----------|
-| _id | ObjectId | _Patrick_ |
-| username | String | _patrick.mvdb_ |
+| _id | ObjectId | *oy986d9asg698d6a69d* |
+| username | String | *patrick.mvdb*|
 | email | String | _pmvdbijl7@gmail.com_ |
-| password | String | _*Y#)GJSo#DKGHu#G_ |
+| password | String | _\*Y#)GJSo#DKGHu#G_ |
 | name | String | _Patrick_ |
 | biography | String | _Welcome to my profile :)_ |
 | createdAt | Date | _2021-03-02T10:12:48.899+00:00_ |
