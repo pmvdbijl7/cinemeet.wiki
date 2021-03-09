@@ -5,7 +5,7 @@ Progressive Enhancement (PE) is the principle of starting with a solid foundatio
  
 <img src="./images/progressive_enhancement.gif" alt="Progressive Enhancement cake example" />
 
-A good example of how Progressive Enhancement works is show in the image below. The first layer of the cake is clean, semantic HTML. This allows text-based, speech-based, antiquated and robotic user-agents to navigate the content of your website properly.
+A good example of how Progressive Enhancement works is shown in the image above. The first layer of the cake is clean, semantic HTML. This allows text-based, speech-based, antiquated and robotic user-agents to navigate the content of your website properly.
 
 The second layer is CSS. This allows visual-based user-agents to display or alter the visual representation of your website's content.
 
