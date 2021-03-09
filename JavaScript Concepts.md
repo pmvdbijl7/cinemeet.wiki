@@ -62,3 +62,65 @@ When you declare a variable with `const` or `let` within a curly brace (`{}`), y
 console.log(firstname);
 ```
 The block scope is a subset of a function scope since functions need to be declared with curly braces (unless you're using arrow functions with an implicit return).
+
+# Context
+Context is always the value of the `this` keyword which is a reference to the object that "owns" the currently executing code or the function where it's looked at. We know that `window` is a global object in the browser so if we type `this` in the console and it should return window object, which it does.
+
+### 'Use Strict' Context
+When using `use strict` in a function, the context i.e. this keyword behaves differently. Context remains whatever it was called upon.
+```js
+function func() {
+    'use strict';
+    return this;
+}
+```
+
+### Arrow Function Context
+Arrow functions work differently from regular functions in terms of context. `this` will always refer to the lexical scope, i.e. `this` retains the value of the enclosing lexical context's.
+```js
+const a = () => {
+    return this;
+}
+```
+
+### Object's Prototype Chain Context
+Context follows the same rule, i.e. if the function is on an object's prototype chain, `this` refers to the object the method was called on.
+```js
+var obj = {
+    func: function() {
+        return this.x;
+    }
+}
+```
+
+### Event Handlers Context
+The context in case event handlers refers to the element that received the event. Here we added a jquery click event on body tag of the DOM, and we can see that the context returns the body elment.
+```js
+$('body').on('click', function(e) {
+    console.log(this);
+    console.log(this === window);
+    console.log(e.currentTarget === this);
+});
+```
+
+### Execution Context
+Execution context is the 'environment' or scope in which a function executes in. Every time a function is called, a new execution context is created. Every call to an execution context has 2 stages:
+1. Creation - when the function is called
+2. Activation - when the function is executed
+
+The value of `this` is determined at creation phase, not at the time of execution. However, `this` determination rule remains the same.
+
+### How To Explicitly Change The Context?
+We can dynamically change the context of any method by using either the `call()`, `apply()` or `bind()` method.
+
+**Call** - The very first argument `call` takes in is context you want to use. Afterward, you can pass in any number of comma-seperated values.
+```js
+foo.call(context, param1, param2, param3);
+```
+
+**Appyl** - This is the same as `call` but differs in the sense of no. of argument. Apply only support 2 arguments, context and an array of values.
+```js
+foo.apply(context, [param1, param2, param3]);
+```
+
+**Bind** - Bind returns a new function which is permanently bound to the first argument of `bind` regardless of how the function is being used. `bind` does not invoke the bound function immediately, rather it returns a new function we can run later.
