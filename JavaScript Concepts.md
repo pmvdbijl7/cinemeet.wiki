@@ -124,3 +124,31 @@ foo.apply(context, [param1, param2, param3]);
 ```
 
 **Bind** - Bind returns a new function which is permanently bound to the first argument of `bind` regardless of how the function is being used. `bind` does not invoke the bound function immediately, rather it returns a new function we can run later.
+
+# Hoisting
+Hoisting is a JavaScript mechanism where variables and function declarations are moved to the top of their scope before code execution. Inevitably, this means that no matter where functions and variables are declared, they are moved to the top of their scope regardless of whether their scope is global or local. For example:
+```js
+var firstname; // Declare firstname
+firstname = 'Patrick'; // Assign Patrick to firstname
+
+elem - document.getElementById('firstname'); // Find element
+elem.innerHTML = firstname;                  // Display firstname in the element
+```
+
+Variables defined with `let` and `const` are hoisted to the top of the block, but not _initialized_. This means that the block of code is aware of the variable, but it cannot be used until it has been declared.
+
+Using a `let` variable before it is declared will result in a `ReferenceError`. The variable is in a "temporal dead zone" from the start of the block until it is declared.
+```js
+// This will result in a ReferenceError
+firstname =  'Patrick'; 
+let firstname;
+```
+
+Using a `const` variable before it is declared, is a syntax error, so the code will simply not run.
+```js
+// This code will not run
+firstname = 'Patrick';
+const firstname;
+```
+
+To many developers hoisting is an unknown or overlooked behavior of JavaScript. If a developer doesn't understand hoisting, programs may contain bugs. To avoid bugs, **always declare all variables at the beginning of every scope**.
