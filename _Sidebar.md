@@ -19,8 +19,8 @@
 + [Database Structure](https://github.com/pmvdbijl7/matching-app/wiki/Database-Structure)
 
 ## Client-side
-+ [Progressive Enhancement](https://github.com/pmvdbijl7/matching-app/wiki/Progressive-Enhancement)
 + [Javascript Concepts](https://github.com/pmvdbijl7/matching-app/wiki/Javascript-Concepts)
++ [Progressive Enhancement](https://github.com/pmvdbijl7/matching-app/wiki/Javascript-Concepts#Progressive-Enhancement)
 + [Component](https://github.com/pmvdbijl7/matching-app/wiki/Component)
 
 ## Meta
