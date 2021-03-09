@@ -1,5 +1,5 @@
 Welcome to my Matching App wiki!
 
-On this page you can find all general information and assignments of Blok Tech. For specific information, homework and assignments of a course, you can navigate to each course using the sidebar.
+On this page you can find all general information and assignments of Blok Tech. For specific information, homework and assignments, you can navigate using the sidebar.
 
 ***
