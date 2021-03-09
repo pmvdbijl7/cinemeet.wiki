@@ -118,7 +118,7 @@ We can dynamically change the context of any method by using either the `call()`
 foo.call(context, param1, param2, param3);
 ```
 
-**Appyl** - This is the same as `call` but differs in the sense of no. of argument. Apply only support 2 arguments, context and an array of values.
+**Apply** - This is the same as `call` but differs in the sense of no. of argument. Apply only support 2 arguments, context and an array of values.
 ```js
 foo.apply(context, [param1, param2, param3]);
 ```
@@ -152,3 +152,34 @@ const firstname;
 ```
 
 To many developers hoisting is an unknown or overlooked behavior of JavaScript. If a developer doesn't understand hoisting, programs may contain bugs. To avoid bugs, **always declare all variables at the beginning of every scope**.
+
+# Closures
+A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In other words, a closure gives you access to an outer function's scope from an inner function. In JavaScript, closures are created every time a function is created, at function creation time.
+
+Below you can see `init()` creates a local variable called `firstname` and a function called `displayFirstname()`. The `displayFirstname()` function is an inner function that is defined inside `init()` and is available only within the body of the `init()` function. Note that the `displayFirstname()` function has no local variables of its own. However, since inner functions have access to the variables of outer functions, `displayFirstname()` can access the variable `firstname` declared in the parent function, `init()`.
+```js
+function init() {
+    var firstname = 'Patrick'; // Firstname is a local variable created by init
+    function displayFirstname() { // displayFirstname() is the inner function, a closure
+        alert(firstname); // User variable declared in the parent function
+    }
+    displayFirstname();
+}
+init();
+```
+
+Running the code below here has exactly the same effect as the previous example of the `init()` function above. What's different is that the `displayFirstname()` inner function is returned from the outer function before being executed.
+```js
+function makeFunc() {
+    var firstname = 'Patrick';
+    function displayFirstname() {
+        alert(firstname);
+    }
+    return displayFirstname;
+}
+
+var myFunc = makeFunc();
+myFunc();
+```
+
+Closures are useful because they let you associate data with a function that operates on that data. This has obvious parallels to object-oriented programming, where objects allow you to associate data with on or more methods. Consequently, you can use a closure anywhere that you might normally use an object with only a single method.
