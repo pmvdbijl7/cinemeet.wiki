@@ -11,6 +11,10 @@ The second layer is CSS. This allows visual-based user-agents to display or alte
 
 The third layer is JavaScript. This allows user-agents that are capable of using it to provide your users with enhanced usability.
 
+### Resources Used
++ Sam Dwyer, S. D. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
++ Progressive Enhancement. (2017, 15 februari). [Illustratie]. Shopify. https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323
+
 # Scope
 A scope in JavaScript defines what variables you have access to. There are two kinds of scope - global scope and local scope.
 + Global scope are the variables who are declared outside of a block
@@ -62,6 +66,9 @@ When you declare a variable with `const` or `let` within a curly brace (`{}`), y
 console.log(firstname);
 ```
 The block scope is a subset of a function scope since functions need to be declared with curly braces (unless you're using arrow functions with an implicit return).
+
+### Resources Used
++ Liew, Z. (2019, 17 januari). JavaScript Scope and Closures. CSS-Tricks. https://css-tricks.com/javascript-scope-closures/
 
 # Context
 Context is always the value of the `this` keyword which is a reference to the object that "owns" the currently executing code or the function where it's looked at. We know that `window` is a global object in the browser so if we type `this` in the console and it should return window object, which it does.
@@ -125,6 +132,9 @@ foo.apply(context, [param1, param2, param3]);
 
 **Bind** - Bind returns a new function which is permanently bound to the first argument of `bind` regardless of how the function is being used. `bind` does not invoke the bound function immediately, rather it returns a new function we can run later.
 
+### Resources Used
++ Gupta, D. (2019, 26 december). Understanding Javascript ‘this’ keyword (Context) - Towards Data Science. Medium. https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
+
 # Hoisting
 Hoisting is a JavaScript mechanism where variables and function declarations are moved to the top of their scope before code execution. Inevitably, this means that no matter where functions and variables are declared, they are moved to the top of their scope regardless of whether their scope is global or local. For example:
 ```js
@@ -152,6 +162,10 @@ const firstname;
 ```
 
 To many developers hoisting is an unknown or overlooked behavior of JavaScript. If a developer doesn't understand hoisting, programs may contain bugs. To avoid bugs, **always declare all variables at the beginning of every scope**.
+
+### Resources Used
++ JavaScript Hoisting. (z.d.). W3Schools. https://www.w3schools.com/js/js_hoisting.asp
++ Wakio, M. (2021, 25 februari). Understanding Hoisting in JavaScript. DigitalOcean. https://www.digitalocean.com/community/tutorials/understanding-hoisting-in-javascript
 
 # Closures
 A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In other words, a closure gives you access to an outer function's scope from an inner function. In JavaScript, closures are created every time a function is created, at function creation time.
@@ -183,3 +197,6 @@ myFunc();
 ```
 
 Closures are useful because they let you associate data with a function that operates on that data. This has obvious parallels to object-oriented programming, where objects allow you to associate data with on or more methods. Consequently, you can use a closure anywhere that you might normally use an object with only a single method.
+
+### Resources Used
++ Closures - JavaScript | MDN. (2021, 19 februari). Mozilla. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
