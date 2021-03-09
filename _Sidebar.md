@@ -21,6 +21,7 @@
 ## Client-side
 + [Javascript Concepts](https://github.com/pmvdbijl7/matching-app/wiki/Javascript-Concepts)
 + [Progressive Enhancement](https://github.com/pmvdbijl7/matching-app/wiki/Javascript-Concepts#Progressive-Enhancement)
++ [Scope](https://github.com/pmvdbijl7/matching-app/wiki/Javascript-Concepts#Scope)
 + [Component](https://github.com/pmvdbijl7/matching-app/wiki/Component)
 
 ## Meta
