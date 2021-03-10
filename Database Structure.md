@@ -11,4 +11,6 @@ To show what the database structure looks like, below is a table of the users co
 | createdAt | Date | _2021-03-02T10:12:48.899+00:00_ |
 | updatedAt | Date | _2021-03-05T13:11:47.730+00:00_ |
 
-<img src=./images/mongodb.jpg alt="MongoDB database structure" />
+<p align="left">
+    <img src=./images/mongodb.jpg alt="MongoDB database structure" />
+</p>
