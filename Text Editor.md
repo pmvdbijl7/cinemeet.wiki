@@ -9,3 +9,11 @@ There are many different themes you can use on VS Code. VS Code itself already h
 In addition to choosing a theme, I also adjusted a number of settings of my text editor. For example, I have adjusted the "tab-size". This way you can adjust the editor even more to your own preferences.
 
 <img src=./images/vscode_settings.jpg alt="Visual Studio Code Settings" />
+
+## Extensions
+The extensions I have installed in my text editor are:
++ ESLint (as linter)
++ GitLens (to see where and when I committed code)
++ Material Icon Theme (to show material icons as files)
++ npm (to use npm inside of the VS Code terminal)
++ Prettier (as formatter)
