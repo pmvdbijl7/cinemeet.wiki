@@ -12,4 +12,4 @@ Nowadays, there are many different linters, which provide many types of checks. 
 + Security checks
 
 ## The linter I will use
-I chose to use **ESLint** as a linter in combination with **Prettier** as a formatter. The only reason I chose this is because these are the most famous tools for me. In this case, ESLint takes care of finding syntax errors and problems in the code. And Prettier takes care of the formatting of my code.
+I chose to use **ESLint** as a linter in combination with **Prettier** as a formatter. The only reason I chose this is because these are the most known tools for me. In this case, ESLint takes care of finding syntax errors and problems in the code. And Prettier takes care of the formatting of my code.
