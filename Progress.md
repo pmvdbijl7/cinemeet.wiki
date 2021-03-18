@@ -5,7 +5,7 @@ Finally I also installed a preprocessor called **Sass** in my devDependencies. T
 For more information about the extensions/packages that I have installed you can click on the links.
 
 # Week 2
-In this second week I read some articles on how to make a good [**`readme.md`**](https://github.com/pmvdbijl7/matching-app/blob/main/README.md) for my project. For this I put the main topics applicable to my project in the [**`readme.md`**](https://github.com/pmvdbijl7/matching-app/blob/main/README.md) along with some badges to give information about the version numbers of packages I use for my project, or to give information about the commit activity of the repository.
+In this second week I read some articles on how to make a good [**`readme.md`**](https://github.com/pmvdbijl7/cinemeet/blob/main/README.md) for my project. For this I put the main topics applicable to my project in the [**`readme.md`**](https://github.com/pmvdbijl7/cinemeet/blob/main/README.md) along with some badges to give information about the version numbers of packages I use for my project, or to give information about the commit activity of the repository.
 Then I started creating a **Git strategy** to indicate how I write my commit messages and whether I use branches and issues.
 I also started coding the pages that I ultimately need for my features.
 

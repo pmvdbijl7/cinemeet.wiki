@@ -1,13 +1,13 @@
 With the Git strategy in this repository, I'm going to create seperate branches each time I want to commit a bug or a feature. In addition, I will also create a "develop" branch to which I will pull all commits from the separate branches. At the beginning of each week on Monday, I will merge the develop branch with the main branch when I am satisfied with the changes/additions made.
 
 To make it clear how I want commit messages to be written in this repository, I have set a few rules:
-1. [Separate subject form body with a blank line](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#separate-subject-from-body-with-a-blank-line)
-2. [Limit the subject line to 50 characters](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#limit-the-subject-line-to-50-characters)
-3. [Capitalize the subject line](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#capitalize-the-subject-line)
-4. [Do not end the subject line with a period](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#do-not-end-the-subject-line-with-a-period)
-5. [Use the imperative mood in the subject line](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#use-the-imperative-mood-in-the-subject-line)
-6. [Wrap the body at 72 characters](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#wrap-the-body-at-72-characters)
-7. [Use the body to explain _what_ and _why_ vs. _how_](https://github.com/pmvdbijl7/matching-app/wiki/Project-Tech#use-the-body-to-explain-what-and-why-vs-how)
+1. [Separate subject form body with a blank line](https://github.com/pmvdbijl7/cinemeet/wiki/Project-Tech#separate-subject-from-body-with-a-blank-line)
+2. [Limit the subject line to 50 characters](https://github.com/pmvdbijl7/cinemeet/wiki/Project-Tech#limit-the-subject-line-to-50-characters)
+3. [Capitalize the subject line](https://github.com/pmvdbijl7/cinemeet/wiki/Project-Tech#capitalize-the-subject-line)
+4. [Do not end the subject line with a period](https://github.com/pmvdbijl7/cinemeet/wiki/Project-Tech#do-not-end-the-subject-line-with-a-period)
+5. [Use the imperative mood in the subject line](https://github.com/pmvdbijl7/cinemeet/wiki/Project-Tech#use-the-imperative-mood-in-the-subject-line)
+6. [Wrap the body at 72 characters](https://github.com/pmvdbijl7/cinemeet/wiki/Project-Tech#wrap-the-body-at-72-characters)
+7. [Use the body to explain _what_ and _why_ vs. _how_](https://github.com/pmvdbijl7/cinemeet/wiki/Project-Tech#use-the-body-to-explain-what-and-why-vs-how)
 
 ### Separate subject from body with a blank line
 First of all, it is not always necessary to add a body to a commit. Sometimes a single line is fine, especially when the change is so simple that no further explanation is necessary. But if a commit could use a little more explanation, you should write a body. If you do this, you should do that by leaving a blank line between the subject and the body.
